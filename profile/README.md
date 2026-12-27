@@ -1,6 +1,13 @@
-# Paysum
+<a href="https://paysum.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://paysum.io/brand/kit/paysum-logo-light.png">
+    <img alt="Paysum" width="176" src="https://paysum.io/brand/kit/paysum-logo-dark.png">
+  </picture>
+</a>
 
 [**Paysum**](https://paysum.io/) helps sellers take payments and deliver digital products, including files, license keys and Discord roles.
+
+[![Orders and delivery status in the Paysum dashboard](https://paysum.io/assets/tour/v1/posters/en/dashboard-orders.webp)](https://paysum.io/features/delivery)
 
 ## Choose an integration
 
