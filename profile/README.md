@@ -23,3 +23,9 @@ For a custom integration, start with the [API documentation](https://docs.paysum
 ## Store setup
 
 The [Help Center](https://help.paysum.io/) covers store configuration. Choose a guide for [delivering a file](https://help.paysum.io/help/sell-file), [loading license stock](https://help.paysum.io/help/add-product) or [granting a Discord role](https://help.paysum.io/help/discord-roles). The [Paysum blog](https://paysum.io/blog) covers platform comparisons and practical storefront tests.
+
+## Need help with a purchase?
+
+[Sign in with the email you used at checkout](https://customers.paysum.io/orders) to find your orders or contact the seller.
+
+[Who handles the sale?](https://paysum.io/legal/terms#buyers) · [Request a refund](https://help.paysum.io/help/request-refund) · [Report a store](https://paysum.io/report-abuse)
